@@ -1,0 +1,95 @@
+{
+  "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0",
+  "iterations": 1001,
+  "seconds": 4153,
+  "resumed_from": 750,
+  "resume_command": "python3 train_resume.py --max_iters 1001 --exp_name qpos_strong --resume logs/qpos_strong/model_750.pt",
+  "prefix_seconds": 3077,
+  "resume_seconds": 1076,
+  "resume_note": "Actor, critic, optimizer restored; environment and RNG reinitialized.",
+  "name": "qpos_strong",
+  "source": "70ea0fe0e039846126bd0f87f38738b710a0d515",
+  "command": "python3 train.py --exp_name qpos_strong",
+  "infer": "python3 inference.py --checkpoint logs/qpos_strong/model_1000.pt --episodes 10",
+  "checkpoint": "model_1000.pt",
+  "scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 30.0
+  },
+  "learning_rate": 0.001,
+  "mean_reward": 4536.5146484375,
+  "episodes": [
+    {
+      "seed": 42,
+      "reward": 106.57,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.228
+    },
+    {
+      "seed": 43,
+      "reward": 106.24,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.387
+    },
+    {
+      "seed": 44,
+      "reward": 110.23,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.425
+    },
+    {
+      "seed": 45,
+      "reward": 109.26,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.373
+    },
+    {
+      "seed": 46,
+      "reward": 101.22,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.397
+    },
+    {
+      "seed": 47,
+      "reward": 107.92,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.298
+    },
+    {
+      "seed": 48,
+      "reward": 104.87,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.363
+    },
+    {
+      "seed": 49,
+      "reward": 108.45,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.436
+    },
+    {
+      "seed": 50,
+      "reward": 113.26,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.389
+    },
+    {
+      "seed": 51,
+      "reward": 100.86,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.384
+    }
+  ]
+}

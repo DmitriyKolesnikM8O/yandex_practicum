@@ -1,0 +1,90 @@
+{
+  "seconds": 4703,
+  "change": "env_cfg.reward_config.scales.box_target = 40.0",
+  "iterations": 1001,
+  "name": "box_target_strong",
+  "source": "70ea0fe0e039846126bd0f87f38738b710a0d515",
+  "command": "python3 train.py --exp_name box_target_strong",
+  "infer": "python3 inference.py --checkpoint logs/box_target_strong/model_1000.pt --episodes 10",
+  "checkpoint": "model_1000.pt",
+  "scales": {
+    "box_target": 40.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "mean_reward": 775.573974609375,
+  "episodes": [
+    {
+      "seed": 42,
+      "reward": 418.9,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.228
+    },
+    {
+      "seed": 43,
+      "reward": 485.79,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.387
+    },
+    {
+      "seed": 44,
+      "reward": 448.64,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.358
+    },
+    {
+      "seed": 45,
+      "reward": 482.56,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.372
+    },
+    {
+      "seed": 46,
+      "reward": 476.57,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.398
+    },
+    {
+      "seed": 47,
+      "reward": 476.16,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.291
+    },
+    {
+      "seed": 48,
+      "reward": 462.61,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.369
+    },
+    {
+      "seed": 49,
+      "reward": 489.26,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.437
+    },
+    {
+      "seed": 50,
+      "reward": 482.26,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.389
+    },
+    {
+      "seed": 51,
+      "reward": 471.71,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.373
+    }
+  ]
+}

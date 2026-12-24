@@ -1,0 +1,90 @@
+{
+  "seconds": 4569,
+  "change": "",
+  "iterations": 1001,
+  "name": "baseline",
+  "source": "70ea0fe0e039846126bd0f87f38738b710a0d515",
+  "command": "python3 train.py --exp_name baseline",
+  "infer": "python3 inference.py --checkpoint logs/baseline/model_1000.pt --episodes 10",
+  "checkpoint": "model_1000.pt",
+  "scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "mean_reward": 1370.3084716796875,
+  "episodes": [
+    {
+      "seed": 42,
+      "reward": 1493.42,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.006
+    },
+    {
+      "seed": 43,
+      "reward": 1550.01,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.003
+    },
+    {
+      "seed": 44,
+      "reward": 1505.65,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.01
+    },
+    {
+      "seed": 45,
+      "reward": 1328.88,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.029
+    },
+    {
+      "seed": 46,
+      "reward": 1594.5,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.013
+    },
+    {
+      "seed": 47,
+      "reward": 1614.79,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.007
+    },
+    {
+      "seed": 48,
+      "reward": 1501.39,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.011
+    },
+    {
+      "seed": 49,
+      "reward": 1411.67,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.016
+    },
+    {
+      "seed": 50,
+      "reward": 1571.1,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.008
+    },
+    {
+      "seed": 51,
+      "reward": 1596.57,
+      "grasp": true,
+      "success": true,
+      "distance_m": 0.008
+    }
+  ]
+}

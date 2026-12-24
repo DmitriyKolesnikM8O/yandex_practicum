@@ -1,0 +1,44 @@
+# ---- служебные каталоги проекта ----
+theory/
+.opencode/
+.idea/
+.vscode/
+.tmp/
+*.tmp
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ---- тяжёлые артефакты: по умолчанию скрыты ----
+logs/
+*.pt
+*.mp4
+*.log
+
+# ---- исключения: данные завершённых опытов остаются в репозитории ----
+!logs/
+logs/*/
+!logs/baseline/
+!logs/num_envs_2048/
+!logs/box_target_strong/
+!logs/qpos_strong/
+!logs/box_target_weak/
+logs/*/*
+!logs/*/config.json
+!logs/*/reward_scales.json
+!logs/*/events.out.tfevents.*
+!logs/*/model_1000.pt
+!results/*/video.mp4
+!series_t4/evidence/*/eval.log

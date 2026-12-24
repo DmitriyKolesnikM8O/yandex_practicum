@@ -1,0 +1,26 @@
+Среда:            PandaPickCube
+Устройство:       cuda:0
+Параллельных сред: 2048
+Итерации:         1001
+Лог/чекпоинты:    logs/num_envs_2048
+
+mujoco_menagerie not found. Downloading...
+
+Cloning mujoco_menagerie:           | 0/? [00:00<?]
+Cloning mujoco_menagerie: ██████████| 100/100 [00:03<00:00]
+Cloning mujoco_menagerie: ██████████| 100/100 [00:03<00:00]
+Error downloading mujoco_menagerie: Command '['git', 'clone']' returned non-zero exit status 128.
+Traceback (most recent call last):
+  File "/workspace/train.py", line 146, in <module>
+    main()
+  File "/workspace/train.py", line 95, in main
+    raw_env = registry.load(ENV_NAME, config=env_cfg)
+  File "/usr/local/lib/python3.10/dist-packages/mujoco_playground/_src/registry.py", line 55, in load
+    return manipulation.load(env_name, config, config_overrides)
+  File "/usr/local/lib/python3.10/dist-packages/mujoco_playground/_src/manipulation/__init__.py", line 114, in load
+    mjx_env.ensure_menagerie_exists()  # Ensure menagerie exists when environment is loaded.
+  File "/usr/local/lib/python3.10/dist-packages/mujoco_playground/_src/mjx_env.py", line 101, in ensure_menagerie_exists
+    _clone_with_progress(
+  File "/usr/local/lib/python3.10/dist-packages/mujoco_playground/_src/mjx_env.py", line 80, in _clone_with_progress
+    raise subprocess.CalledProcessError(process.returncode, ["git", "clone"])
+subprocess.CalledProcessError: Command '['git', 'clone']' returned non-zero exit status 128.
